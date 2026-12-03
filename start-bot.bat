@@ -8,8 +8,8 @@ set "PY=%LOCALAPPDATA%\Programs\Python\Python312\python.exe"
 if not exist "%PY%" set "PY=python"
 
 REM Optional: start MetaTrader 5 first (edit the path if yours is different, or delete these 3 lines)
-if exist "C:\Program Files\XM MT5\terminal64.exe" (
-  tasklist /FI "IMAGENAME eq terminal64.exe" | find /I "terminal64.exe" >nul || (start "" "C:\Program Files\XM MT5\terminal64.exe" & timeout /t 40 >nul)
+if exist "C:\Program Files\MetaTrader 5 EXNESS\terminal64.exe" (
+  tasklist /FI "IMAGENAME eq terminal64.exe" | find /I "terminal64.exe" >nul || (start "" "C:\Program Files\MetaTrader 5 EXNESS\terminal64.exe" & timeout /t 40 >nul)
 )
 
 :loop
