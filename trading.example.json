@@ -1,8 +1,10 @@
 {
   "broker": {
-    "name": "xm",
+    "name": "exness",
     "mt5": {
-      "suffix": "",
+      "login": 434157116,
+      "server": "Exness-MT5Trial7",
+      "suffix": "m",
       "server_utc_offset_hours": null,
       "commission_per_lot_round_turn": 0.0
     }
